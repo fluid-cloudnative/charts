@@ -2,6 +2,22 @@ apiVersion: v1
 entries:
   fluid:
   - apiVersion: v2
+    appVersion: 1.1.0-71fce80bb
+    created: "2026-12-21T08:40:18.342175182Z"
+    description: A Helm chart to deploy fluid in Kubernetes
+    digest: ff64405fec8894d5accdf5a68d0f64f1774c5eb7b6ec3ec291c8e45ce55449ad
+    home: https://github.com/fluid-cloudnative/fluid
+    keywords:
+    - category:data
+    - fluid
+    - namespace:fluid-system
+    - releaseName:fluid
+    name: fluid
+    type: application
+    urls:
+    - https://github.com/fluid-cloudnative/charts/releases/download/helm-chart-fluid-1.1.0-alpha.14/fluid-1.1.0-alpha.14.tgz
+    version: 1.1.0-alpha.14
+  - apiVersion: v2
     appVersion: 1.1.0-dcb76167
     created: "2026-11-20T02:02:06.341953081Z"
     description: A Helm chart to deploy fluid in Kubernetes
@@ -1793,4 +1809,4 @@ entries:
     urls:
     - https://github.com/fluid-cloudnative/charts/releases/download/helm-chart-fluid-0.8.4/fluid-0.8.4.tgz
     version: 0.8.4
-generated: "2026-11-20T02:02:06.342366405Z"
+generated: "2026-12-21T08:40:18.34258503Z"
